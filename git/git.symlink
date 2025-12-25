@@ -1,0 +1,14 @@
+[user]
+	email = bp4m4h94@gmail.com
+	name = Ryan Tsai
+	signingKey = 
+[gpg]
+	format = 
+	program = gpg
+[commit]
+	gpgSign = false
+[tag]
+	forceSignAnnotated = false
+[gpg "ssh"]
+	program = 
+	allowedSignersFile = 
